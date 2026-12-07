@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">crapthings' GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 266, Total Commits  (last year) : 2540, Total PRs: 172, Total Issues: 1115, Contributed to (last year): 8</desc>
+        <desc id="descId">Total Stars Earned: 266, Total Commits  (last year) : 2510, Total PRs: 172, Total Issues: 1115, Contributed to (last year): 8</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 41.71469824909648;
+        stroke-dashoffset: 41.7178737888056;
       }
     }
   
